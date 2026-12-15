@@ -102,7 +102,7 @@ Tahap ini ditulis di `src/orang_3/orang3_defuzzification_output.py` (logika Cent
 | `simpan_output(top_kandidat, filepath)` | Menyimpan 10 kandidat terbaik ke `peringkat.xlsx` sesuai format PDF |
 | `plot_kurva_output()` & `plot_peta_2d()` | Menghasilkan gambar grafik untuk laporan |
 
-Integrasi end-to-end dijalankan melalui `src/main.py` dan aplikasi demo interaktif tersedia pada `src/app.py`.
+Integrasi end-to-end dijalankan melalui `src/main.py`.
 
 ---
 
@@ -113,5 +113,5 @@ Bagian Orang 3 dibantu menggunakan AI (Gemini) untuk menyusun modul, integrasi, 
 | No | Prompt (ringkas) | Output AI | Evaluasi kritis |
 | --- | --- | --- | --- |
 | 1 | Merancang modul Orang 3 (`defuzzification`, *tie-breaker*, `simpan_output`) agar kompatibel dengan Orang 1 & Orang 2 | Kode `orang3_defuzzification_output.py` menggunakan metode Centroid diskrit 200 titik | Diperiksa kesesuaian *return value* `inferensi()` Orang 2 yang berupa tuple `(kekuatan_output, rule_aktif)` sehingga tidak terjadi error tipe data. [Diisi Hafizh: verifikasi rumus Centroid dan pemilihan jumlah titik = 200] |
-| 2 | Mengintegrasikan modul 3 peran ke `main.py` dan membuat simulator demo `app.py` | Kode `main.py`, `Readme.txt`, dan `app.py` (Streamlit *What-If Simulator*) | Diuji langsung pada 50 data `risiko_kredit.xlsx`, menghasilkan `peringkat.xlsx` ukuran `(10, 5)` tanpa library fuzzy eksternal. [Diisi Hafizh: hasil uji coba slider/inspeksi di Streamlit] |
+| 2 | Mengintegrasikan modul 3 peran ke `main.py` | Kode `main.py` dan `Readme.txt` | Diuji langsung pada 50 data `risiko_kredit.xlsx`, menghasilkan `peringkat.xlsx` ukuran `(10, 5)` tanpa library fuzzy eksternal. [Diisi Hafizh: hasil verifikasi eksekusi `main.py`] |
 | 3 | Menyusun grafik output dan analisis kasus skor kembar (*tie-breaker*) | `kurva_output.png`, `peta_keputusan_2d.png`, dan draft analisis ini | Dikonfirmasi secara matematis bahwa 9 kandidat mendapat skor `15,4256` dan kedua lapis *tie-breaker* bekerja (termasuk kasus `P48` vs `P33` di cicilan `8%`). [Diisi Hafizh: catatan koreksi atau penyesuaian redaksi] |

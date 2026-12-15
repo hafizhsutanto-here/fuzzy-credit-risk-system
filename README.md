@@ -14,7 +14,6 @@ Sistem ini mengimplementasikan **Logika Fuzzy Mamdani (100% Pure Python)** tanpa
 | **Orang 2** | **Fahmi** | `src/orang_2/orang2_inferensi.py` | Penyusunan `RULE_BASE` (9 aturan IF–THEN) & `inferensi()` Mamdani |
 | **Orang 3** | **Hafizh** | `src/orang_3/orang3_defuzzification_output.py` | `defuzzification()` (**Centroid**), *tie-breaker*, grafik output/2D, & `simpan_output()` |
 | **Integrasi CLI** | **Tim** | `src/main.py` & `src/Readme.txt` | Menjalankan 5 tahap sistem fuzzy dan menghasilkan `src/peringkat.xlsx` |
-| **Bonus Demo** | **Tim** | `src/app.py` | Simulator interaktif Streamlit (*What-If Slider* & Peta Keputusan 2D) |
 
 ---
 
@@ -23,16 +22,7 @@ Sistem ini mengimplementasikan **Logika Fuzzy Mamdani (100% Pure Python)** tanpa
 Masuk ke folder `src/`:
 ```bash
 cd src
-```
-
-### 1. Program Utama (CLI) — Menghasilkan `peringkat.xlsx`
-```bash
 python main.py
-```
-
-### 2. Bonus Demo Interaktif (Streamlit)
-```bash
-streamlit run app.py
 ```
 
 ---
