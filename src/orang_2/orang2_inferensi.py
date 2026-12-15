@@ -14,6 +14,7 @@ RULE_BASE = [
 
 
 def inferensi(mu_input):
+    """Inferensi Mamdani: kekuatan aturan (min), agregasi per label risiko (max)."""
     kekuatan_output = {label: 0.0 for label in LABEL}
     rule_aktif = []
 
