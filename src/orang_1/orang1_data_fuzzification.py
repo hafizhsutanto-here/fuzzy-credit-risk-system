@@ -14,7 +14,8 @@ import pandas as pd
 # ---------------------------------------------------------------------------
 
 FOLDER_PROGRAM = os.path.dirname(os.path.abspath(__file__))
-FILE_DATA = os.path.join(FOLDER_PROGRAM, "risiko_kredit.xlsx")
+FILE_DATA = os.path.normpath(
+    os.path.join(FOLDER_PROGRAM, "..", "risiko_kredit.xlsx"))
 
 KOLOM_ID = "ID"
 KOLOM_GAJI = "Gaji (juta rupiah/bulan)"
