@@ -148,8 +148,8 @@ Atau buka `src/Fuzzy_Risiko_Kredit_Kelompok4.ipynb` di Jupyter Notebook / VS Cod
 **Kelompok 4 — Kelas DS-05-02 (S1 Sains Data, Telkom University Surabaya)**  
 Dosen Pengampu: *Amalia Nur Alifah, S.Si., M.Si.*
 
-| Peran | Nama | NIM | GitHub |
-| :--- | :--- | :---: | :--- |
-| **Orang 1** — Data & Fuzzification | Haryo Seno Raihan Maulana Luqman | `108102500025` | [@xenoo-droid](https://github.com/xenoo-droid) |
-| **Orang 2** — Rule Base & Inferensi | Fahmi Dzulqarnaini | `108102500026` | [@Archants](https://github.com/Archants) |
-| **Orang 3** — Defuzzification & Output | Muhammad Hafizh Basita Sutanto | `108102500022` | [@hafizhsutanto-here](https://github.com/hafizhsutanto-here) |
+| Peran | Nama | GitHub |
+| :--- | :--- | :--- |
+| **Orang 1** — Data & Fuzzification | Haryo Seno Raihan Maulana Luqman | [@xenoo-droid](https://github.com/xenoo-droid) |
+| **Orang 2** — Rule Base & Inferensi | Fahmi Dzulqarnaini | [@Archants](https://github.com/Archants) |
+| **Orang 3** — Defuzzification & Output | Muhammad Hafizh Basita Sutanto | [@hafizhsutanto-here](https://github.com/hafizhsutanto-here) |
